@@ -398,7 +398,7 @@
     {
       "uuid": "37d5439b-b0c3-4a4c-a316-cad4f2f5e5b9",
       "question": "Quel opérateur MongoDB permet de rechercher des documents dont une valeur est supérieure à un certain seuil ?",
-      "options": ["$eq", "$lt", "$gte", "gt"],
+      "options": ["$eq", "$lt", "$gte", "$gt"],
       "answer": "$gt"
     },
     {
