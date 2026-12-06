@@ -541,6 +541,325 @@
         "Le contrôle qualité régulier"
       ],
       "answer": "La reconnaissance des compétences et des réussites"
+    },
+    {
+      "uuid": "56wpu41r",
+      "question": "Comment peut-on définir le management ?",
+      "options": [
+        "La gestion précise du budget et des ressources financières pour optimiser les performances",
+        "Une méthode réservée aux dirigeants des entreprises pour contrôler la productivité",
+        "Un ensemble de règles disciplinaires destinées à surveiller les employés et maximiser leur adhésion  à la vision d'entreprise",
+        "Un ensemble de techniques pour gérer, organiser, diriger, contrôler et planifier les activités afin d'améliorer la performance"
+      ],
+      "answer": "Un ensemble de techniques pour gérer, organiser, diriger, contrôler et planifier les activités afin d'améliorer la performance"
+    },
+    {
+      "uuid": "wd3q3yyh",
+      "question": "Que signifie l'expression « Leader est différent d'un chef » ?",
+      "options": [
+        "Un leader n'a aucune responsabilité dans les résultats de l'équipe alors que le chef rends des comptes à son n+1",
+        "Un chef est toujours plus compétent qu'un leader car son influence est plus grande et permet une meilleur direction",
+        "Le leadership ne se réduit pas à la position hiérarchique : il repose sur l'influence et l'adhésion",
+        "Un leader doit remplacer progressivement tous les chefs pour favoriser l'autonomie et la hiérarchie transversale"
+      ],
+      "answer": "Le leadership ne se réduit pas à la position hiérarchique : il repose sur l'influence et l'adhésion"
+    },
+    {
+      "uuid": "29scmukq",
+      "question": "Quelle limite du rôle du manager justifie l'importance de déléguer ?",
+      "options": [
+        "L'omniscience : un manager ne peut pas tout savoir ni tout faire",
+        "La temporalité : le temps n'est pas une contrainte pour un manager",
+        "Le cadre : la culture d'entreprise est toujours trop rigide",
+        "La compétence : un manager doit avoir une trop vaste connaissance impossible à assimiler"
+      ],
+      "answer": "L'omniscience : un manager ne peut pas tout savoir ni tout faire"
+    },
+    {
+      "uuid": "npovres1",
+      "question": "Selon le cours, quelle est la principale cause d'échec des projets informatiques ?",
+      "options": [
+        "Un nombre trop élevé de développeurs seniors",
+        "Un manque systématique de puissance de calcul",
+        "Des causes humaines plutôt que techniques",
+        "Le choix d'un langage de programmation inadapté"
+      ],
+      "answer": "Des causes humaines plutôt que techniques"
+    },
+    {
+      "uuid": "4u9s2u13",
+      "question": "Quelle caractéristique d'une équipe performante correspond à la capacité à pivoter rapidement en cas de besoin ?",
+      "options": [
+        "L'adaptabilité",
+        "L'autonomie",
+        "Le soutien mutuel",
+        "La communication ouverte"
+      ],
+      "answer": "L'adaptabilité"
+    },
+    {
+      "uuid": "qri5wqq7",
+      "question": "Parmi ces éléments, lequel est un obstacle à la performance d'une équipe cité dans le cours ?",
+      "options": [
+        "Une reconnaissance irrégulière des efforts",
+        "Des objectifs définies longtemps à l'avance",
+        "Des feedbacks constants",
+        "Une charge de travail excessive"
+      ],
+      "answer": "Une charge de travail excessive"
+    },
+    {
+      "uuid": "yl2sr5pk",
+      "question": "Quel critère d'un objectif SMART permet de vérifier objectivement s'il a été atteint ?",
+      "options": [
+        "Mesurable",
+        "Temporel",
+        "Atteignable",
+        "Réaliste"
+      ],
+      "answer": "Mesurable"
+    },
+    {
+      "uuid": "f5827mhy",
+      "question": "Que regroupe la conduite du changement ?",
+      "options": [
+        "L'ensemble des règles pour forcer un projet à évoluer",
+        "L'ensemble des choix des prestataires qui développeront le nouveau logiciel",
+        "L'ensemble des actions pour préparer et accompagner un changement",
+        "L'ensemble des formations necessaires à l'utilisation des nouveaux outils"
+      ],
+      "answer": "L'ensemble des actions pour préparer et accompagner un changement"
+    },
+    {
+      "uuid": "3u63l7dy",
+      "question": "Quelle est la première étape de la conduite du changement dans la vision simplifiée du cours ?",
+      "options": [
+        "Comprendre le changement",
+        "Ancrer le changement dans les pratiques",
+        "Accompagner la transition par des points réguliers",
+        "Former les équipes à l'outil retenu"
+      ],
+      "answer": "Comprendre le changement"
+    },
+    {
+      "uuid": "84rcjrd0",
+      "question": "Que comprend l'étape « Ancrer le changement » ?",
+      "options": [
+        "L'explication du pourquoi et des impacts du changement",
+        "De nouvelles pratiques, de nouveaux indicateurs et la reconnaissance des succès",
+        "L'identification des freins et la formation continue des acteurs",
+        "L'annonce officielle du changement à l'ensemble des équipes"
+      ],
+      "answer": "De nouvelles pratiques, de nouveaux indicateurs et la reconnaissance des succès"
+    },
+    {
+      "uuid": "6dqt4vhe",
+      "question": "Comment le cours qualifie-t-il souvent la résistance au changement ?",
+      "options": [
+        "Un phénomène qui disparaît d'elle-même rapidement",
+        "Une faute professionnelle à sanctionner",
+        "Un signal à écouter plutôt qu'un refus catégorique",
+        "Une preuve que le changement est inutile"
+      ],
+      "answer": "Un signal à écouter plutôt qu'un refus catégorique"
+    },
+    {
+      "uuid": "revykpfe",
+      "question": "Dans quel ordre se présentent les phases de la courbe du changement (inspirée de Kübler-Ross) ?",
+      "options": [
+        "Résistance, choc, déni, acceptation, engagement",
+        "Choc, déni, résistance, acceptation, engagement",
+        "Choc, résistance, déni, engagement, acceptation",
+        "Déni, choc, acceptation, résistance, engagement"
+      ],
+      "answer": "Choc, déni, résistance, acceptation, engagement"
+    },
+    {
+      "uuid": "of3n8oc4",
+      "question": "Qu'implique le fait que chacun n'avance pas au même rythme sur la courbe du changement ?",
+      "options": [
+        "Le manager doit adapter son accompagnement à chaque personne",
+        "Le manager doit imposer un rythme identique à tous",
+        "Seuls les profils techniques ont besoin d'accompagnement",
+        "Le changement doit être abandonné pour les plus lents"
+      ],
+      "answer": "Le manager doit adapter son accompagnement à chaque personne"
+    },
+    {
+      "uuid": "slkle8u2",
+      "question": "Laquelle de ces pratiques est à éviter lors d'un changement ?",
+      "options": [
+        "Communiquer tôt et souvent",
+        "Valoriser les progrès réalisés",
+        "Annoncer le changement au dernier moment",
+        "Impliquer les utilisateurs finaux"
+      ],
+      "answer": "Annoncer le changement au dernier moment"
+    },
+    {
+      "uuid": "pmvycoh7",
+      "question": "Quel impact humain typique est associé à l'automatisation d'un processus ?",
+      "options": [
+        "La fin du contrôle hiérarchique",
+        "La peur de la suppression de postes",
+        "La surcharge informationnelle",
+        "La perte de lien liée à l'isolement"
+      ],
+      "answer": "La peur de la suppression de postes"
+    },
+    {
+      "uuid": "q1gz5et2",
+      "question": "Que provoque-t-on en voulant conduire un changement trop rapidement ?",
+      "options": [
+        "Une adoption plus rapide et plus durable",
+        "Un gain de confiance envers le management",
+        "Une baisse des résistances individuelles",
+        "Le rejet du changement par les équipes"
+      ],
+      "answer": "Le rejet du changement par les équipes"
+    },
+    {
+      "uuid": "opockmjr",
+      "question": "Pourquoi la méthode Agile facilite-t-elle la conduite du changement ?",
+      "options": [
+        "Parce qu'elle fige le périmètre dès le début du projet",
+        "Parce qu'elle remplace la communication par de la documentation",
+        "Grâce aux petites itérations et aux feedbacks fréquents",
+        "Parce qu'elle supprime toute évolution des besoins en cours de projet"
+      ],
+      "answer": "Grâce aux petites itérations et aux feedbacks fréquents"
+    },
+    {
+      "uuid": "gsqssjdh",
+      "question": "Dans le cours, que permet de limiter le WIP (Work In Progress) d'un tableau Kanban en période de changement ?",
+      "options": [
+        "La surcharge de travail",
+        "Le nombre de parties prenantes",
+        "Le nombre de réunions quotidiennes",
+        "La durée des sprints"
+      ],
+      "answer": "La surcharge de travail"
+    },
+    {
+      "uuid": "xo24y8mf",
+      "question": "Quel outil managérial sert à suivre l'adoption d'un changement ?",
+      "options": [
+        "La rétrospective de sprint",
+        "Le Daily Scrum",
+        "L'organigramme de l'entreprise",
+        "Les KPI"
+      ],
+      "answer": "Les KPI"
+    },
+    {
+      "uuid": "uuhkjudj",
+      "question": "Quelle est la durée habituelle d'un sprint Scrum ?",
+      "options": [
+        "Entre 2 et 3 mois",
+        "Exactement 2 semaines",
+        "Entre 1 et 4 semaines",
+        "Entre 1 et 3 jours"
+      ],
+      "answer": "Entre 1 et 4 semaines"
+    },
+    {
+      "uuid": "y10gwsj4",
+      "question": "Quelle est la durée du Daily Scrum ?",
+      "options": [
+        "5 minutes",
+        "1 heure",
+        "15 minutes",
+        "30 minutes"
+      ],
+      "answer": "15 minutes"
+    },
+    {
+      "uuid": "jco61oad",
+      "question": "Quelle est la taille habituelle d'une équipe de développement Scrum ?",
+      "options": [
+        "Plus de 30 membres",
+        "3 à 9 membres",
+        "1 à 2 membres",
+        "10 à 30 membres"
+      ],
+      "answer": "3 à 9 membres"
+    },
+    {
+      "uuid": "du94lqwz",
+      "question": "Quel est le but de la Sprint Review ?",
+      "options": [
+        "Distribuer des sanctions aux membres en retard de livraison",
+        "Réfléchir collectivement aux processus internes de l'équipe",
+        "Définir les objectifs du prochain sprint pour chacun des collaborateurs",
+        "Présenter l'incrément aux parties prenantes pour recueillir leurs retours"
+      ],
+      "answer": "Présenter l'incrément aux parties prenantes pour recueillir leurs retours"
+    },
+    {
+      "uuid": "vvpyens9",
+      "question": "Que se passe-t-il lors du Sprint Planning ?",
+      "options": [
+        "L'équipe analyse ses difficultés du sprint passé pour envisager des solutions",
+        "Le Product Owner planifie l'ensemble du backlog produit pour les prochains sprints",
+        "L'équipe technique présente les étapes de développement du produit aux non-techniciens",
+        "L'équipe définit l'objectif du sprint et choisit les éléments du backlog à développer"
+      ],
+      "answer": "L'équipe définit l'objectif du sprint et choisit les éléments du backlog à développer"
+    },
+    {
+      "uuid": "l6tmuzew",
+      "question": "Comment doit être l'incrément livré à la fin d'un sprint ?",
+      "options": [
+        "Validé par le Scrum Master et le Product Owner",
+        "Complet à 100 % par rapport au backlog produit initial du sprint",
+        "En cours de construction avec un backlog planifié pour le prochain sprint",
+        "Potentiellement livrable et utilisable"
+      ],
+      "answer": "Potentiellement livrable et utilisable"
+    },
+    {
+      "uuid": "sv9kpeon",
+      "question": "Quel est l'intérêt d'adhérer collectivement à une Definition of Done (DoD) ?",
+      "options": [
+        "Pouvoir détecter les collaborateurs qui ne terminent pas leur travail",
+        "Évaluer globalement l'état d'avancement du projet",
+        "Compter le nombre de tâches effectuées par chaque employés",
+        "Partager une même notion de qualité pour considérer un travail comme terminé"
+      ],
+      "answer": "Partager une même notion de qualité pour considérer un travail comme terminé"
+    },
+    {
+      "uuid": "1gbztt62",
+      "question": "Quel membre de l'équipe Scrum est chargé de formuler et communiquer l'objectif du Produit ?",
+      "options": [
+        "Le Scrum Master",
+        "Le Product Owner",
+        "L'investisseur",
+        "Le client uniquement"
+      ],
+      "answer": "Le Product Owner"
+    },
+    {
+      "uuid": "jrjl7v4t",
+      "question": "Laquelle de ces missions relève du Scrum Master ?",
+      "options": [
+        "Décider les priorités des tâches à réaliser",
+        "Réaliser seul la revue de l'incrément du sprint",
+        "Accompagner l'équipe dans l'autogestion et lever les obstacles",
+        "Prioriser le backlog produit selon la valeur des fonctionnalités"
+      ],
+      "answer": "Accompagner l'équipe dans l'autogestion et lever les obstacles"
+    },
+    {
+      "uuid": "8n8sxfsd",
+      "question": "Que signifie « sécuriser la parole » ?",
+      "options": [
+        "S'assurer que les propos tenus en réunion resterons confidentiels",
+        "Favoriser un climat où chacun peut soulever un problème sans crainte de jugement",
+        "Enregistrer les conversations de l'équipe pour garder la preuve des comportements déplacés",
+        "Interdire les critiques et communiquer sur ce qui est acceptable en entreprise"
+      ],
+      "answer": "Favoriser un climat où chacun peut proposer soulever un problème sans crainte de jugement"
     }
   ]
 }
